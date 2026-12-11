@@ -87,6 +87,10 @@ supabase/schema.sql      # Schéma de la base
 scripts/seed.mjs         # Import des œuvres + coordonnées
 ```
 
+## Licence
+
+Distribué sous licence **MIT**. Voir le fichier [LICENSE](LICENSE).
+
 ## Sécurité
 
 - Les clés Supabase ne sont utilisées que côté serveur (Route Handlers).
